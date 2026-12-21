@@ -1,5 +1,5 @@
 # The Homebrew formula of Telesma, as a template: .github/workflows/homebrew.yml fills in the
-# release (1.8.0), the checksum of its source archive (5eedec799a0eb0b230bf514ef5c8269d11b3135bfacfd4e26b093eaaba706a3b) and the repository (mario12358/telesma)
+# release (1.9.0), the checksum of its source archive (069e8da64eaeaf287af36b529d4481a9c699b84a5720853fba81c311f6f4727c) and the repository (mario12358/telesma)
 # when a vX.Y.Z tag is pushed, and commits the result to the tap (<owner>/homebrew-telesma,
 # Formula/telesma.rb). Change the formula here, never in the tap: the next release overwrites it.
 #
@@ -10,8 +10,8 @@
 class Telesma < Formula
   desc "Autonomous development loop for Claude Code: spec, plan, tasks, tests, commits"
   homepage "https://github.com/mario12358/telesma"
-  url "https://github.com/mario12358/telesma/archive/refs/tags/v1.8.0.tar.gz"
-  sha256 "5eedec799a0eb0b230bf514ef5c8269d11b3135bfacfd4e26b093eaaba706a3b"
+  url "https://github.com/mario12358/telesma/archive/refs/tags/v1.9.0.tar.gz"
+  sha256 "069e8da64eaeaf287af36b529d4481a9c699b84a5720853fba81c311f6f4727c"
   license "MIT"
 
   def install
